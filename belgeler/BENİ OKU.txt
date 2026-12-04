@@ -1,0 +1,71 @@
+FASTKEYS PANOSU — KISA KULLANIM
+================================
+
+AÇMAK
+  FastKeysPanosu.exe dosyasına çift tıklayın. Kurulum gerekmez.
+  Klasörü istediğiniz yere taşıyabilirsiniz; yalnız çok uzun bir klasör yoluna
+  (ör. iç içe birçok klasörün en dibine) koymayın, program açılmayabilir.
+  Masaüstü ya da C:\Araçlar gibi kısa bir yer en iyisidir.
+
+  İnternetten indirildiği ve imzasız olduğu için Windows her açılışta "Yayımcı
+  doğrulanamadı" diye sorabilir. Bir kez şunu yapın, bir daha sormaz:
+  FastKeysPanosu.exe'ye sağ tıklayın → Özellikler → altta "Engellemeyi Kaldır"ı
+  işaretleyin → Tamam. (Bilgisayar açılınca kendiliğinden başlaması için de gerekli.)
+  Mavi "Windows bilgisayarınızı korudu" penceresi çıkarsa: "Ek bilgi" → "Yine de
+  çalıştır".
+
+  İlk açılışta promptlarınız yeni düzende (11 sekme) gelir ve programın yanında
+  "promptlar.txt" dosyası oluşur. Bundan sonra pano bu dosyayı gösterir.
+
+KULLANMAK
+  Panoda her satır bir FastKeys tetikleyicisidir (":derin Derin Düşünme & Analiz").
+  Sağdaki sayı, o menüde kaç seçenek olduğunu gösterir. Yazı büyüklüğü pencereye göre
+  kendiliğinden ayarlanır; tam ekranda bütün tetikleyiciler tek ekrana sığar.
+
+  - Bir tetikleyicinin üzerine gelin (ya da tıklayın): seçenekleri yanında açılır.
+    Numaralar FastKeys menüsündeki numaralardır.
+  - Seçeneğe tıklayın: metni kopyalar ("kopyalandı" yazısı çıkar).
+    Seçeneğin üzerinde durunca metnin tamamı yanda görünür.
+  - Sayısı olmayan satırlar tek metinlidir: tıklayınca doğrudan kopyalar.
+  - Yazmaya başlayın: hiçbir yere tıklamadan arar; eşleşen seçenekler hemen listelenir,
+    Enter ilk sonucu kopyalar.
+  - Klavyeyle: ↑ ↓ tetikleyiciler arasında gezer (menüsü yanında açılır), → menüye girer,
+    ↑ ↓ seçenek seçer, Enter kopyalar, ← geri çıkar.
+  - Esc: önce aramayı siler ya da açık menüyü kapatır; bir daha basınca panoyu gizler.
+  - Ctrl + fare tekerleği: yazıyı büyütür/küçültür (hatırlanır).
+  - F11: tam ekran; tekrar basınca eski boyutuna döner.
+
+ÜST DÜĞMELER
+  Her zaman üstte ........ Pano diğer pencerelerin altında kalmaz.
+  Windows ile başlat ..... Bilgisayar açılınca panonun kendiliğinden açılması için
+                           (bir kez yapmanız yeterli): düğmeye basın, iki klasör açılır.
+                           FastKeysPanosu.exe'yi farenin SAĞ tuşuyla Başlangıç klasörüne
+                           sürükleyin, "Burada kısayol oluştur"u seçin. Kapatmak için düğmeye
+                           yeniden basın.
+  Kopyalayınca gizle ..... Bir satırı kopyalayınca pano görev çubuğuna iner.
+  Prompt dosyasını aç .... promptlar.txt dosyasını Not Defteri gibi bir düzenleyicide açar.
+
+  Panoyu fareyle istediğiniz monitöre taşıyıp boyutlandırın; bir sonraki açılışta
+  aynı yerde açılır. O monitör artık takılı değilse ana ekranda açılır.
+  Pano zaten açıkken bir daha çalıştırırsanız (ör. Flow Launcher'dan) yeni pencere
+  açılmaz, açık olan öne gelir.
+
+PROMPT EKLEMEK / DEĞİŞTİRMEK
+  "Prompt dosyasını aç" düğmesine basın, değiştirin, kaydedin. Pano kendiliğinden
+  yenilenir. Dosyada yazım hatası olursa pano kapanmaz: son düzgün hâli göstermeye
+  devam eder ve üstte neyin düzeltilmesi gerektiğini yazar.
+  Yapay zekâya ekletmek için "Yapay Zeka Talimati.txt" dosyasındaki metni kullanın.
+
+GÜNCELLEME
+  Yeni bir sürüm gönderirsem önce panoyu kapatın. Zip'e sağ tıklayıp "Tümünü
+  ayıkla"yı seçin; açılan pencerede hedef olarak FastKeysPanosu klasörünün
+  BULUNDUĞU klasörü seçin (ör. Masaüstü; FastKeysPanosu'nun kendisini değil).
+  "Dosyaları Değiştir veya Atla" sorusunda "Hedefteki dosyaları değiştir"i seçin. Yeni exe'de "Engellemeyi Kaldır"ı
+  (AÇMAK bölümü) yeniden yapın.
+  promptlar.txt ve ayarlarınız (ayarlar.json) pakette olmadığı için ezilmez.
+
+SORUN OLURSA
+  "WebView2 bulunamadı" derse: Microsoft'un sitesinden "WebView2 Runtime"
+  yükleyicisini kurup panoyu yeniden açın (Windows 10/11'de genelde zaten kuruludur).
+  Başka bir sorunda ayrıntılar programın yanındaki kayitlar\gunluk.txt
+  dosyasına yazılır.

@@ -1,0 +1,25 @@
+# Ortam ve gizli bilgiler
+.venv/
+.env
+*.env
+*.key
+*.pem
+secrets*
+
+# Python
+__pycache__/
+*.pyc
+
+# Derleme çıktıları
+build/
+dist/
+*.spec
+
+# Kişisel veri (.fdb, görseller, kendi kodu) — depoya girmez
+kisisel/
+*.fdb
+
+# Çalışma sırasında oluşanlar
+kayitlar/
+ayarlar.json
+promptlar.txt

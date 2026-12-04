@@ -1,0 +1,147 @@
+==============================================================================
+ FASTKEYS PANOSU — PROMPT DOSYASI
+==============================================================================
+ Bu dosyayı Not Defteri ile düzenleyip kaydedin; pano kendiliğinden yenilenir.
+ İlk "@sekme" satırından önceki bu açıklama bölümünü pano okumaz.
+
+ KURALLAR
+ @sekme Ad              -> FastKeys'teki sekme (panoda renkli başlık)
+ @sekme Ad | #00ff9c    -> sekmeye kendi renginizi verir (isteğe bağlı)
+ @dize :derin | Açıklama -> FastKeys'teki "Dize" ve "Açıklama" alanları
+
+ @dize satırının altına FastKeys'teki metni olduğu gibi yapıştırın:
+   - Satır başındaki "/" yeni bir seçenek başlatır (FastKeys'teki gibi).
+   - İlk seçeneğin başında "/" olmasa da olur.
+   - Bir seçenek birden fazla satır sürebilir; bir sonraki "/" satırına kadar.
+   - "Kısa ad::uzun metin" yazarsanız panoda kısa ad görünür, uzun metin kopyalanır.
+ Girişler arasında boş satır bırakabilirsiniz.
+==============================================================================
+
+@sekme Analiz
+@dize :derin | Derin Düşünme & Analiz (6 adet)
+/adım   Adım adım düşünerek ilerle
+/varsayım   Önce varsayımlarını açıkça listele
+/karşı   En güçlü karşı argümanı da yaz
+/kök   Sorunun kök nedenini bul
+/risk   Gözden kaçabilecek riskleri sırala
+/özetle   Sonunda 3 maddelik özet ver
+
+@dize :extra | Ekstra: En Güçlü Kombinasyonlar
+/uzman   Bu konuda 20 yıllık bir uzman gibi yanıtla
+/eleştir   Yanıtını yazdıktan sonra kendini eleştir ve düzelt
+/kıyasla   Seçenekleri tablo hâlinde karşılaştır
+
+@sekme Açıkla
+@dize !.. | Açıklama Seviyeleri (9 adet)
+ELI5   Çocuk seviyesinde basit anlat
+/EL10   Temel ama biraz detaylı
+/EL15   Lise seviyesinde
+/ELICollege   Üniversite seviyesinde
+/ELIPhD   Uzman / Teknik seviye
+/analogies   Benzetmelerle anlat
+/deep   Çok detaylı anlat
+/why   Mantık ve nedeni ile açıkla
+/firstprinciples   Temel prensiplere ayır
+
+@sekme Soru
+@dize :soru | Soru Kalıpları (4 adet)
+/neden   Bunun nedeni nedir? Arka planıyla açıkla.
+/nasıl   Bunu adım adım nasıl yaparım?
+/fark   Aralarındaki fark nedir? Tabloyla göster.
+/örnek   Gerçek hayattan bir örnek ver.
+
+@sekme Soru
+@dize :sor | Soru Sor (Kısa)
+/kısa   Tek cümleyle cevapla.
+/evet   Sadece evet ya da hayır de, sonra bir cümle gerekçe yaz.
+
+@sekme Altyazı
+@dize :altyazı | Altyazı Düzenleme
+/temizle   Bu altyazıdaki zaman kodlarını kaldır, metni paragraflara böl.
+/çevir   Bu altyazıyı Türkçeye çevir, zaman kodlarını koru.
+
+@sekme Çevir
+@dize :çevir | Çeviri (3 adet)
+/tr   Aşağıdaki metni doğal bir Türkçeye çevir:
+/en   Translate the following text into natural English:
+/resmi   Bu metni resmî bir dille yeniden yaz:
+
+@sekme Google
+@dize :g | Google Arama
+https://www.google.com/search?q=
+
+@sekme Siteleri Aç
+@dize :site | Sık Kullanılan Siteler
+/github   https://github.com
+/github   https://github.com
+/youtube   https://youtube.com
+
+@sekme 3dsMax
+@dize :max | 3dsMax Yardım (5 adet)
+/uv   UV açma adımlarını sırayla anlat
+/render   V-Ray ile iç mekân render ayarlarını öner
+/ışık   Gün ışığı kurulumunu açıkla
+/poly   Düşük poligonlu modelleme ipuçları ver
+/script   Bu işi yapan bir MAXScript yaz
+
+@sekme Prompt
+@dize :prompt | Prompt Yarat
+Rol tanımlı prompt::Sen deneyimli bir {alan} uzmanısın.
+Görevin: {görev}
+Kurallar:
+- Kısa ve net yaz
+- Emin olmadığın yerde bunu belirt
+- Sonunda yapılacaklar listesi ver
+/Kod incelemesi::Aşağıdaki kodu incele. Hataları, güvenlik açıklarını ve
+okunabilirlik sorunlarını madde madde yaz; her biri için düzeltilmiş kod ver.
+/Öğretmen modu::Bana bu konuyu sokratik yöntemle öğret: önce soru sor,
+cevabıma göre ilerle, doğrudan cevabı söyleme.
+
+@sekme Yarat
+@dize :fikir | Fikir Üretme & Brainstorm (5 adet)
+/10fikir   Bu konuda 10 farklı fikir üret
+/tersine   Sorunu tersine çevirerek düşün
+/scamper   SCAMPER yöntemiyle fikir üret
+/kombin   İki alakasız alanı birleştir
+/seç   Fikirleri etki/çaba matrisine yerleştir
+
+@dize :stil | 3. Yazı & Stil İyileştirme (4 adet)
+/akıcı   Metni daha akıcı hâle getir
+/kısalt   Anlamı bozmadan yarı uzunluğa indir
+/samimi   Daha samimi bir dille yeniden yaz
+/resmî   Daha resmî bir dille yeniden yaz
+
+@sekme Karşılama
+@dize :merhaba | Karşılama Mesajı
+Merhaba, mesajın için teşekkürler. Bugün içinde dönüş yapacağım.
+
+@sekme Teşekkürler
+@dize :tşk | Teşekkür Mesajları (2 adet)
+/kısa   Çok teşekkür ederim, iyi çalışmalar dilerim.
+/uzun   Yardımın için çok teşekkür ederim, gerçekten işime yaradı.
+
+@sekme Ben
+@dize :ben | Hakkımda (Kısa Tanıtım)
+Merhaba, ben bir yazılım geliştiricisiyim. Tekrarlayan işleri
+otomatikleştiren araçlar yapıyorum.
+
+@sekme E-posta
+@dize :mail | E-posta Kalıpları (3 adet)
+/toplantı   Merhaba, yarın 14:00'te kısa bir toplantı yapabilir miyiz?
+/takip   Merhaba, geçen hafta gönderdiğim e-postayı hatırlatmak istedim.
+/izin   Merhaba, cuma günü izinli olacağım; acil bir şey olursa telefonla ulaşabilirsiniz.
+
+@sekme Programlar
+@dize :not | Not Defteri
+notepad.exe
+
+@sekme Küfür
+@dize :sakin | Sakinleş
+/nefes   Derin bir nefes al. Bu da geçecek.
+
+@sekme Satılık
+@dize :ilan | Satılık İlan Şablonu
+Satılık: {ürün}
+Durumu: {durum}
+Fiyat: {fiyat} TL
+Not: Kargo alıcıya aittir.

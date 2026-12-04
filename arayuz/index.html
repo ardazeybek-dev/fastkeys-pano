@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>FastKeys Panosu</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="marka" aria-hidden="true"><span class="marka-isaret"></span>FastKeys Panosu</div>
+
+  <label class="arama">
+    <span class="arama-istem" aria-hidden="true">&gt;</span>
+    <input id="arama" type="text" spellcheck="false" autocomplete="off"
+           placeholder="Aramak için yazmaya başlayın" aria-label="Ara">
+    <span id="sayac" class="arama-sayac"></span>
+  </label>
+
+  <nav class="anahtarlar">
+    <button class="anahtar" data-ayar="ustte" title="Pano diğer pencerelerin üstünde kalır">
+      <span class="anahtar-kutu"></span>Her zaman üstte
+    </button>
+    <button class="anahtar" data-ayar="acilista" title="Bilgisayar açılınca panonun kendiliğinden açılması için Başlangıç klasörüne kısayol koymayı gösterir">
+      <span class="anahtar-kutu"></span>Windows ile başlat
+    </button>
+    <button class="anahtar" data-ayar="kopyalayinca_gizle" title="Bir satırı kopyaladığınızda pano görev çubuğuna iner">
+      <span class="anahtar-kutu"></span>Kopyalayınca gizle
+    </button>
+    <button class="dugme" id="dosyayi-ac" title="Prompt dosyasını bilgisayarınızdaki metin düzenleyicide açar">Prompt dosyasını aç</button>
+  </nav>
+</header>
+
+<div id="uyari" class="uyari" hidden></div>
+
+<main id="pano" class="pano"><div id="izgara" class="izgara"></div><p id="fazlasi" class="fazlasi" hidden></p></main>
+
+<div id="bos" class="bos" hidden></div>
+
+<footer class="alt">
+  <span id="durum" class="durum" aria-live="polite"></span>
+  <span class="ipuclari">
+    <span class="ipucu"><kbd>Tık</kbd> kopyala</span>
+    <span class="ipucu"><kbd>↑</kbd><kbd>↓</kbd> seç</span>
+    <span class="ipucu"><kbd>→</kbd> menüye gir</span>
+    <span class="ipucu"><kbd>Enter</kbd> seçiliyi kopyala</span>
+    <span class="ipucu"><kbd>Esc</kbd> aramayı sil, bir daha basınca gizle</span>
+    <span class="ipucu"><kbd>Ctrl</kbd>+<kbd>tekerlek</kbd> yazı boyutu</span>
+    <span class="ipucu"><kbd>F11</kbd> tam ekran</span>
+  </span>
+</footer>
+
+<div id="acilir" class="acilir" hidden></div>
+
+<div id="onizleme" class="onizleme" role="tooltip" hidden>
+  <div class="onizleme-baslik"></div>
+  <pre class="onizleme-metin"></pre>
+</div>
+
+<script src="uygulama.js"></script>
+</body>
+</html>

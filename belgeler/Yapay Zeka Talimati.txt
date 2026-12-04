@@ -1,0 +1,50 @@
+YAPAY ZEKÂYA PROMPT EKLETMEK
+============================
+
+Nasıl kullanılır:
+  1. promptlar.txt dosyasından değiştirmek istediğiniz sekmenin bölümünü kopyalayın
+     ("@sekme ..." satırından bir sonraki "@sekme" satırına kadar). Tüm dosyayı vermeyin;
+     uzun dosyada yapay zekâ sonunu kesebilir.
+  2. Aşağıdaki çizgiler arasındaki metni yapay zekâya yapıştırın, en alta kopyaladığınız
+     bölümü ve ne istediğinizi yazın.
+  3. Dönen bölümü promptlar.txt'deki eski bölümün yerine yapıştırıp kaydedin. Pano kendiliğinden
+     yenilenir; bir yazım hatası varsa pano üstte nereyi düzeltmeniz gerektiğini yazar.
+  4. Aynı girişi FastKeys'e de ekleyin: "@dize" satırının altındaki metin, FastKeys'teki
+     Metin alanına olduğu gibi yapıştırılacak metindir. "@dize" satırındaki tetikleyici ve
+     açıklama da FastKeys'teki Dize ve Açıklama alanlarıdır.
+
+------------------------------------------------------------------------------------------
+Sana FastKeys Panosu'nun prompt dosyasından bir bölüm vereceğim. Bu dosya bir programın
+okuduğu düz metindir; yapısını aynen koruman gerekiyor. Kurallar:
+
+1. "@sekme Ad" satırı bir sekme başlatır. Sekme adını ben istemedikçe değiştirme.
+   İstersem renk verilebilir: "@sekme Ad | #00ff9c".
+2. "@dize :tetikleyici | Açıklama" satırı bir giriş başlatır. Tetikleyici ":" ile başlayan,
+   boşluksuz tek kelimedir (ör. ":özet"). Bir tetikleyici başka bir tetikleyicinin başı
+   olmamalı (":ton" varken ":tonla" ekleme). Açıklama tek satırdır, içinde "|" kullanma.
+   Site ya da program açan girişlerde satırın sonunda "| Run" vardır; onlara dokunma.
+3. "@dize" satırının altındaki satırlar girişin metnidir:
+   - Satır başındaki "/" yeni bir seçenek başlatır. İlk seçeneğin başında "/" olmaz.
+   - Bir girişte en fazla 10 seçenek olsun (FastKeys menüsünde 1–10 ile seçilir).
+   - Seçenek biçimi: "KOD   Kısa etiket::Gönderilecek uzun metin".
+     KOD boşluksuz, büyük harfli tek kelimedir; KOD ile etiket arasında en az iki boşluk vardır;
+     "::" etiketi metinden ayırır ve bir seçenekte yalnız bir kez geçer.
+   - Uzun metin birden fazla satır sürebilir; yalnız alt satırlar "/" ile başlamamalı.
+   - Bir girişin toplam metni 7.800 karakteri geçmemeli (FastKeys sınırı).
+4. Benim istemediğim hiçbir satırı değiştirme, silme, yeniden sıralama, düzeltme.
+   Mevcut metinlerin yazımına, noktalamasına, boşluklarına dokunma.
+5. Yanıt olarak yalnız bölümün tamamını, değiştirilmiş hâliyle, tek bir kod bloğu içinde ver.
+   Açıklama ekleme, hiçbir satırı kısaltma ya da "..." ile atlama.
+
+Örnek giriş:
+@dize :özet | Özetleme Araçları (2 adet)
+KISA   Kısa özet::Aşağıdaki metni 3 cümleyle özetle.
+/MADDE   Maddeli özet::Aşağıdaki metni ana fikirleri madde madde olacak şekilde özetle.
+Her maddeyi tek cümle tut.
+
+İsteğim:
+[buraya ne istediğinizi yazın, ör. ":özet" girişine "tweet uzunluğunda özet" seçeneği ekle]
+
+Bölüm:
+[buraya promptlar.txt'den kopyaladığınız bölümü yapıştırın]
+------------------------------------------------------------------------------------------
